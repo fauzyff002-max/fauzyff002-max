@@ -2,7 +2,7 @@
 
 ## About Me
 
-- B.Tech Computer Science and Engineering student at K.R. Mangalam University, Gurugram (Batch 2024–28).
+- B.Tech Computer Science and Engineering student at K.R. Mangalam University, Gurugram (Batch 2026–30).
 - Currently learning Python, JavaScript, Linux basics, and Git/GitHub workflows.
 - Interested in Software Development, Web Development, and Artificial Intelligence.
 - Passionate about building practical projects and improving my problem-solving skills.
